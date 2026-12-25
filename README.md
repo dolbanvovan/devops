@@ -10,7 +10,7 @@ CI/CD Workflow: https://github.com/dolbanvovan/devops/blob/main/.github/workflow
 
 Docker Hub образ: https://hub.docker.com/r/loshok1311/cat-app
 
-Работающие сервисы на VPS (158.160.153.23):
+Работающие сервисы на VPS (158.160.153.23) УЖЕ НЕ РАБОТАЮТ(надо запускать локально):
 
 Приложение: http://158.160.153.23:5000
 
